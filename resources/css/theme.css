@@ -1,0 +1,112 @@
+/* Shared design system: tokens, self-hosted fonts and base styles (used by site + admin). */
+
+/* ==========================================================================
+   Design tokens
+   ========================================================================== */
+@theme {
+  /* Breakpoints: 480 / 640 / 768 / 1024 / 1200 / 1440 */
+  --breakpoint-xs: 30rem;
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 75rem;
+  --breakpoint-2xl: 90rem;
+
+  --font-sans: "Plex Arabic", "IBM Plex Sans Arabic", system-ui, "Segoe UI", Tahoma, sans-serif;
+
+  --color-brand-50: #eef4ff;
+  --color-brand-100: #dce8ff;
+  --color-brand-200: #bfd4ff;
+  --color-brand-300: #8fb4ff;
+  --color-brand-400: #5a8dff;
+  --color-brand-500: #2f6dfb;
+  --color-brand-600: #0b57f0;
+  --color-brand-700: #0846c6;
+  --color-brand-800: #0c3a9c;
+  --color-brand-900: #0f327a;
+
+  --color-navy-950: #050b1a;
+  --color-navy-900: #0a1530;
+  --color-navy-800: #0f1f45;
+  --color-navy-700: #18305f;
+  --color-navy-600: #2a4478;
+
+  --color-ink: #0f172a;
+  --color-body: #475569;
+  --color-line: #e5eaf2;
+  --color-surface: #f6f8fc;
+  --color-star: #f5a524;
+  --color-whatsapp: #1fa855;
+
+  --radius-card: 1.25rem;
+  --radius-btn: 0.875rem;
+
+  --shadow-soft: 0 1px 2px rgb(15 23 42 / 0.04), 0 8px 24px -12px rgb(15 23 42 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(15 23 42 / 0.04), 0 24px 48px -20px rgb(11 87 240 / 0.28);
+  --shadow-float: 0 18px 40px -16px rgb(5 11 26 / 0.45);
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+}
+
+/* ==========================================================================
+   Fonts (self-hosted, subset: arabic + latin)
+   ========================================================================== */
+@font-face { font-family: "Plex Arabic"; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/plex-arabic-400-arabic.woff2) format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+@font-face { font-family: "Plex Arabic"; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/plex-arabic-400-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Plex Arabic"; font-style: normal; font-weight: 500; font-display: swap; src: url(../fonts/plex-arabic-500-arabic.woff2) format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+@font-face { font-family: "Plex Arabic"; font-style: normal; font-weight: 500; font-display: swap; src: url(../fonts/plex-arabic-500-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Plex Arabic"; font-style: normal; font-weight: 600; font-display: swap; src: url(../fonts/plex-arabic-600-arabic.woff2) format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+@font-face { font-family: "Plex Arabic"; font-style: normal; font-weight: 600; font-display: swap; src: url(../fonts/plex-arabic-600-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Plex Arabic"; font-style: normal; font-weight: 700; font-display: swap; src: url(../fonts/plex-arabic-700-arabic.woff2) format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+@font-face { font-family: "Plex Arabic"; font-style: normal; font-weight: 700; font-display: swap; src: url(../fonts/plex-arabic-700-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: clip;
+  }
+  body {
+    @apply bg-white font-sans text-body antialiased;
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+  }
+  :lang(ar) body { line-height: 1.8; }
+  :lang(en) body { line-height: 1.65; }
+
+  h1, h2, h3, h4 { @apply text-ink; text-wrap: balance; }
+  :lang(ar) :is(h1, h2, h3) { line-height: 1.35; }
+  :lang(en) :is(h1, h2, h3) { line-height: 1.15; letter-spacing: -0.02em; }
+  p { text-wrap: pretty; overflow-wrap: anywhere; }
+
+  img, svg, video { max-width: 100%; }
+  img { height: auto; }
+
+  :focus-visible {
+    outline: 3px solid var(--color-brand-500);
+    outline-offset: 3px;
+    border-radius: 0.5rem;
+  }
+  ::selection { background: var(--color-brand-100); color: var(--color-ink); }
+
+  body.is-locked { overflow: hidden; }
+  [hidden] { display: none !important; }
+
+  /* Sprite icons: stroke style inherits into <use> shadow trees */
+  .i {
+    width: 1.5rem;
+    height: 1.5rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+  }
+}
+
