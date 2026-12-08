@@ -4,6 +4,7 @@ use App\Http\Middleware\CanonicalHost;
 use App\Http\Middleware\EnsureUserCanAccessAdmin;
 use App\Http\Middleware\NoIndex;
 use App\Http\Middleware\SetLocale;
+use App\Http\Middleware\TrackVisit;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -20,6 +21,7 @@ return Application::configure(basePath: dirname(__DIR__))
             'locale' => SetLocale::class,
             'admin' => EnsureUserCanAccessAdmin::class,
             'noindex' => NoIndex::class,
+            'track' => TrackVisit::class,
         ]);
         $middleware->web(prepend: [CanonicalHost::class]);
         $middleware->redirectGuestsTo(fn () => route('admin.login'));

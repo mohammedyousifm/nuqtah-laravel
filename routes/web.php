@@ -26,7 +26,7 @@ Route::get('robots.txt', [SeoFilesController::class, 'robots'])->name('robots');
 |--------------------------------------------------------------------------
 */
 foreach (array_reverse(Localization::LOCALES, true) as $locale => $prefix) {
-    Route::middleware("locale:{$locale}")->prefix($prefix)->name("{$locale}.")->group(function () {
+    Route::middleware(["locale:{$locale}", 'track'])->prefix($prefix)->name("{$locale}.")->group(function () {
         Route::get('/', HomeController::class)->name('home');
         Route::get('about', [PageController::class, 'about'])->name('about');
         Route::get('contact', [PageController::class, 'contact'])->name('contact');
