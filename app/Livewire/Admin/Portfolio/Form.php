@@ -77,7 +77,7 @@ class Form extends Component
 
         $values = array_map(fn ($v) => $v === '' ? null : $v, $data['form']);
         $values['technologies'] = collect(explode(',', (string) $values['technologies']))->map(fn ($t) => trim($t))->filter()->values()->all() ?: null;
-        $values['published_at'] = $values['published_at'] ?: ($this->project?->published_at ?? now());
+        $values['published_at'] = now();
 
         $isNew = ! $this->project;
         $project = DB::transaction(function () use ($values) {

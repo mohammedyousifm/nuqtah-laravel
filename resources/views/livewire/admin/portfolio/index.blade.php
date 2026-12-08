@@ -56,9 +56,6 @@
                                     <button type="button" wire:click="togglePublished({{ $project->id }})" title="تبديل حالة النشر">
                                         <x-admin.status :on="$project->is_published" />
                                     </button>
-                                    @if ($project->is_published && $project->published_at?->isFuture())
-                                        <span class="a-badge a-badge-blue mt-1">مجدول {{ $project->published_at->format('Y-m-d') }}</span>
-                                    @endif
                                 </td>
                                 <td>
                                     <div class="flex justify-end gap-1">
