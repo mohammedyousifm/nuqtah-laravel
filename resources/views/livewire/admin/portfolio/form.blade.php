@@ -42,7 +42,6 @@
                 <div class="space-y-3">
                     <x-admin.toggle label="منشور" wire:model="form.is_published" />
                     <x-admin.toggle label="مشروع مميز" wire:model="form.is_featured" />
-                    <x-admin.input type="datetime-local" label="تاريخ النشر" name="form.published_at" wire:model="form.published_at" dir="ltr" hint="تاريخ مستقبلي = نشر مجدول" />
                 </div>
             </x-admin.card>
             <x-admin.card title="التفاصيل">
